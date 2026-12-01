@@ -1,20 +1,32 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# CRIS – Railway Land Asset & GIS Boundary Management Platform
 
-# Run and deploy your AI Studio app
+A GIS-based platform designed to manage railway land assets, geographical boundaries, surveys, and related land records through a centralized interface.
 
-This contains everything you need to run your app locally.
+## Overview
 
-View your app in AI Studio: https://ai.studio/apps/9a13f2d1-a254-4840-ba22-f73d2ab4888a
+CRIS Project provides a centralized platform for managing railway land information and visualizing geographical data.
 
-## Run Locally
+## Key Modules
 
-**Prerequisites:**  Node.js
+- Dashboard
+- Land Asset Management
+- GIS Map Visualization
+- Boundary Management
+- Survey Management
+- Reports
+- User Management
 
+## Technology Stack
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- React
+- TypeScript
+- Vite
+- Node.js
+
+## Project Purpose
+
+To simplify railway land asset management, improve geographical data visualization, and support efficient record management.
+
+---
+
+**Project:** CRIS – Railway Land Asset & GIS Boundary Management Platform
