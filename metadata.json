@@ -1,0 +1,6 @@
+{
+  "name": "CRIS Land GB",
+  "description": "Railway land boundary management, GIS parcel mapping, and asset register.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
